@@ -27,3 +27,14 @@ This paper reflects on the development process of two Live Coding languages, Bla
 
 
 ***
+
+## Liveness becomes Entelechy - A scheme for L6 (chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://lucris.lub.lu.se/ws/portalfiles/portal/97930368/iclc2016_church.pdf)
+
+**Abstract**
+
+Integrated development environments have provided increasingly powerful tools for software creation, and yet the creation of complex computer programs remains difficult and time-consuming. Liveness in a programming environment has been identified as one direction in which to pursue further improvements in programmer productivity. We propose a scheme for achieving strategically predictive liveness, that is a scheme that can predict and evaluate considerable features of an application. The scheme exploits statistical properties of code to allow for the synthesis and evaluation of code that is most likely to be useful to the developer. We hypothesize that this will help inculcate liveness into mainstream technical practice.
+
+
+
+***
+
