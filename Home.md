@@ -38,3 +38,8 @@ Integrated development environments have provided increasingly powerful tools fo
 
 ***
 
+## A Block-Based Music Live Coding Environment for Kids (chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://smartech.gatech.edu/bitstream/handle/1853/54660/WAC2016-42.pdf?sequence=1)
+
+**Abstract**
+
+There are a number of live coding environments for creating music. The vast majority of these require the user to be able to read and write and to be able to understand complex syntax. Scratch is a very popular environment for kids to learn how to code. It uses blocks rather than just words to indicate commands. This reduces the amount of reading and typing a child has to do and adds a visual element to creating code. What if we combine the ease of use of a block-based programming environment with live coding of music? Using the combination of Snap (a JavaScript clone of Scratch) plus Tone.js, I’m building a live coding environment for music that kids can use. I will discuss my motivation for building this tool, discuss and demo a couple of iterations of the tool, talk about the various issues I had to work through with Snap and Tone.js, and also what I’d like to add to the tool to make it better. Browse the project page at http://www.fradkin.com/snap-music.html to see the current version of the environment. 
