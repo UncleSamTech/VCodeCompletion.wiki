@@ -17,6 +17,16 @@ Approximate programming is a novel approach to live coding that augments traditi
 
 ***
 
+## Encoding Data into Sound and Music: A Live-Coding Approach
+
+**Abstract**
+
+This study proposes the use of external data in live-coding performance as a mechanism to achieve constraint- or theme-driven creativity. It discusses the analysis of data structures and transforming them to various musical structures while addressing common issues such as the choice of data-processing techniques in time-critical context, handling of previously unseen data, aesthetic presentation of data, and comprehension of data through sound
+
+
+***
+
+
 # Papers Related to OBJ-Visual Code Completion
 
 ## Craft Practices of Live Coding Language Design(http://dx.doi.org/10.5281/zenodo.19318)
@@ -43,3 +53,27 @@ Integrated development environments have provided increasingly powerful tools fo
 **Abstract**
 
 There are a number of live coding environments for creating music. The vast majority of these require the user to be able to read and write and to be able to understand complex syntax. Scratch is a very popular environment for kids to learn how to code. It uses blocks rather than just words to indicate commands. This reduces the amount of reading and typing a child has to do and adds a visual element to creating code. What if we combine the ease of use of a block-based programming environment with live coding of music? Using the combination of Snap (a JavaScript clone of Scratch) plus Tone.js, I’m building a live coding environment for music that kids can use. I will discuss my motivation for building this tool, discuss and demo a couple of iterations of the tool, talk about the various issues I had to work through with Snap and Tone.js, and also what I’d like to add to the tool to make it better. Browse the project page at http://www.fradkin.com/snap-music.html to see the current version of the environment. 
+
+
+***
+
+## Live Coding the Digital Audio Workstation (https://www.researchgate.net/publication/320736060_Live_Coding_the_Digital_Audio_Workstation)
+
+**Abstract**
+
+We describe a new live-coding system, named Gibberwocky, which integrates the Ableton Live digital audio workstation with a browser-based textual coding environment derived from the Gibber project. e live-coding interface emphasizes sequencing of events and parameter changes as opposed to audio synthesis but also affords rapid construction of audio graphs to modulate any parameter in Ableton Live with much greater resolution than is typically found in live-coding systems outputing MIDI. It also extends earlier research on dynamic code annotations with more specific solutions for individual paern generators, and abstractions for musical scores.
+
+
+
+***
+
+## Praxis LIVE - hybrid visual IDE for (live) creative coding
+
+**Abstract**
+
+This paper introduces Praxis LIVE, a hybrid visual IDE and actor-model inspired runtime for (live) creative coding. Originally designed as a rapid development environment for audio-visual projects, Praxis LIVE blurs the lines between visual dataflow (patcher) and code editing, allowing components to be written and extended on-the-fly. Recent releases have placed increased emphasis on Praxis LIVE’s utility as an environment for live-coding alongside its use as a development tool. This paper discusses Praxis LIVE’s runtime architecture, its visual & code editing support, comparisons with similar tools, and some pros and cons of its design.
+
+
+***
+
+
