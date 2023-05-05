@@ -26,7 +26,7 @@ This study proposes the use of external data in live-coding performance as a mec
 
 ***
 
-## CodeBank: Exploring public and private working environments in collaborative live coding performance
+## CodeBank: Exploring public and private working environments in collaborative live coding performance (https://www.semanticscholar.org/paper/CodeBank%3A-Exploring-public-and-private-working-in-Kirkbride/84b905ae73fb0c10a4b137751a3f106b60908a1b)
 
 **Abstract**
 
