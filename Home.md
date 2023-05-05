@@ -97,12 +97,18 @@ This paper introduces Praxis LIVE, a hybrid visual IDE and actor-model-inspired 
 
 This paper reports on a preliminary study of a live coding language for machine learning and machine listening. The study represents early work in a three-year research project that will implement live coding interfaces for novices wanting to apply machine learning and machine listening in their work.
 
+***
+
 
 ## Introducing Makkeróni, a web-based audio operating system (chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://webaudioconf.com/_data/papers/pdf/2019/2019_75.pdf)
 
 **Abstract**
 
 Makkeróni is a self-documented live coding system running in a browser, simulating a text-based linux shell, and producing sounds with and during running their commands. In this paper I present the main possibilities currently implemented: text input, soundfile playback, network cooperation, etc.; while looking forward to the uncovered topics as well.
+
+
+***
+
 
 ## Nanc-in-a-Can Canon Generator. SuperCollider code capable of generating and visualizing temporal canons critically and algorithmically
 
@@ -118,4 +124,16 @@ that overlap with speci#c interests of live coders and strategies to generate ca
 Combining the ideas of Nancarrow and the practices of Mexican (and hopefully international) live coding
 communities may produce a di&erent conception of time, one that emphasizes slowness, simultaneity and
 multiplicity.
+
+
+***
+
+## Cibo: An Autonomous TidalCyles Performer (https://www.semanticscholar.org/paper/Cibo-%3A-An-Autonomous-TidalCyles-Performer-Stewart/a5b599d319a5487cee122c8b22b41f0f41aa52fe)
+
+**Abstract**
+
+The authors created a sequence-to-sequence style neural net algorithm to autonomously perform TidalCycles. This paper
+outlines how this approach is distinct from other styles of automatic sound and score generators, describes in detail the
+implementation of the algorithm, asks some philosophical questions and speculates on related future research.
+
 
