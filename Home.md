@@ -26,6 +26,21 @@ This study proposes the use of external data in live-coding performance as a mec
 
 ***
 
+## CodeBank: Exploring public and private working environments in collaborative live coding performance
+
+**Abstract**
+
+This paper introduces the collaborative live coding platform, CodeBank, which utilizes public and private working within
+musical performances across a network. CodeBank allows live coders to create polished live performances of improvised
+and experimental music using the live coding environment, FoxDot. The system is split into two applications; client and
+server. The server application generates audio for the audience while performers use the client to listen to and experiment
+with, a local version synchronized with the server through headphones. Taking inspiration from collaborative software
+development tools, which provide version control, such as Git and Mercurial, performances in CodeBank involve ‘pulling’
+codes from the server-side central repository to listen to changes before ‘pushing’ the snippet back to the server.
+
+
+***
+
 
 # Papers Related to OBJ-Visual Code Completion
 
@@ -71,7 +86,7 @@ We describe a new live-coding system, named Gibberwocky, which integrates the Ab
 
 **Abstract**
 
-This paper introduces Praxis LIVE, a hybrid visual IDE and actor-model inspired runtime for (live) creative coding. Originally designed as a rapid development environment for audio-visual projects, Praxis LIVE blurs the lines between visual dataflow (patcher) and code editing, allowing components to be written and extended on-the-fly. Recent releases have placed increased emphasis on Praxis LIVE’s utility as an environment for live-coding alongside its use as a development tool. This paper discusses Praxis LIVE’s runtime architecture, its visual & code editing support, comparisons with similar tools, and some pros and cons of its design.
+This paper introduces Praxis LIVE, a hybrid visual IDE and actor-model-inspired runtime for (live) creative coding. Originally designed as a rapid development environment for audio-visual projects, Praxis LIVE blurs the lines between visual dataflow (patcher) and code editing, allowing components to be written and extended on-the-fly. Recent releases have placed increased emphasis on Praxis LIVE’s utility as an environment for live coding alongside its use as a development tool. This paper discusses Praxis LIVE’s runtime architecture, its visual & code editing support, comparisons with similar tools, and some pros and cons of its design.
 
 
 ***
