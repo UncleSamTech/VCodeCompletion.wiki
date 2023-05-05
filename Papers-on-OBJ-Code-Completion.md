@@ -93,3 +93,12 @@ outlines how this approach is distinct from other styles of automatic sound and 
 implementation of the algorithm, asks some philosophical questions and speculates on related future research.
 
 
+***
+
+
+## Hydra : live coding networked visuals
+
+**Abstract**
+
+Hydra is a browser-based platform for live coding visuals, in which each window of the browser can be used as a node of a modular and distributed video synthesizer
+
