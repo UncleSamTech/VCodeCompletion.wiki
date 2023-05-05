@@ -97,3 +97,11 @@ This paper introduces Praxis LIVE, a hybrid visual IDE and actor-model-inspired 
 
 This paper reports on a preliminary study of a live coding language for machine learning and machine listening. The study represents early work in a three-year research project that will implement live coding interfaces for novices wanting to apply machine learning and machine listening in their work.
 
+
+## Introducing Makkeróni, a web-based audio operating system (chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://webaudioconf.com/_data/papers/pdf/2019/2019_75.pdf)
+
+**Abstract**
+
+Makkeróni is a self-documented live coding system running in a browser, simulating a text-based linux shell, and producing sounds with and during running their commands. In this paper I present the main possibilities currently implemented: text input, soundfile playback, network cooperation, etc.; while looking forward to the uncovered topics as well.
+
+
