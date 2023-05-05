@@ -104,4 +104,18 @@ This paper reports on a preliminary study of a live coding language for machine 
 
 Makkeróni is a self-documented live coding system running in a browser, simulating a text-based linux shell, and producing sounds with and during running their commands. In this paper I present the main possibilities currently implemented: text input, soundfile playback, network cooperation, etc.; while looking forward to the uncovered topics as well.
 
+## Nanc-in-a-Can Canon Generator. SuperCollider code capable of generating and visualizing temporal canons critically and algorithmically
+
+**Abstract**
+
+In the present paper a SuperCollider library designed to produce temporal canons, like the ones proposed by
+Conlon Nancarrow, is explored in order to create new temporal conceptions within the #eld of live coding.
+We will provide a de#nition of temporal canons as a compositional strategy that allows the audition of polytemporality
+by expressing a musical idea at di&erent speeds simultaneously. Likewise, our intention is to socialize
+the work of Nancarrow, o)en captured by a reduced academic niche, so it may be used in broader
+and more diverse se*ings. In this paper a broad introduction to the library is provided emphasizing the aspects
+that overlap with speci#c interests of live coders and strategies to generate canons algorithmically.
+Combining the ideas of Nancarrow and the practices of Mexican (and hopefully international) live coding
+communities may produce a di&erent conception of time, one that emphasizes slowness, simultaneity and
+multiplicity.
 
