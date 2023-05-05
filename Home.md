@@ -41,4 +41,8 @@ codes from the server-side central repository to listen to changes before ‘pus
 
 ***
 
+## CineVivo : Livecoding Language for Visuals (https://www.semanticscholar.org/paper/CineVivo%3A-a-mini-language-for-live-visuals-Rodr%C3%ADguez-Betancur/b80199b2868e0cbac2165bc4fcf408cadb31a76e)
 
+**Abstract**
+
+CineVivo is a concept-tool for live visual performance where code-text can become a second layer of communication and visual information. CineVivo is a mini-language ongoing development in OpenFrameworks by Esteban Betancur. Th is concept-tool has also been explored and exploded by connecting with other open sources platforms such as Supercollider, Chuck, and Tidal using OSC protocol. Th e following paper presents an overview of the conceptual framework, and the technical speci ﬁ cations embedded in CineVivo, as well as a deep description of MOTHER, an electronic literature live-performance where CineVivo was used.
