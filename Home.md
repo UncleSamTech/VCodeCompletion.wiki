@@ -17,7 +17,7 @@ Approximate programming is a novel approach to live coding that augments traditi
 
 ***
 
-## Encoding Data into Sound and Music: A Live-Coding Approach
+## Encoding Data into Sound and Music: A Live-Coding Approach (https://www.semanticscholar.org/paper/Encoding-Data-into-Sound-and-Music-%3A-A-Live-Coding-Tsuchiya-Freeman/9937bc9a8cdf6c1106610f0e81bcfabd3a027247)
 
 **Abstract**
 
