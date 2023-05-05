@@ -91,7 +91,7 @@ This paper introduces Praxis LIVE, a hybrid visual IDE and actor-model-inspired 
 
 ***
 
-## Live Coding Machine Learning and Listening: A Survey on the Design of Languages and Environments for Live Coding
+## Live Coding Machine Learning and Listening: A Survey on the Design of Languages and Environments for Live Coding (chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/http://users.sussex.ac.uk/~thm21/thor/pdfs/Kiefer_Magnusson_ICLC19.pdf)
 
 **Abstract**
 
