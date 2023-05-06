@@ -45,4 +45,16 @@ codes from the server-side central repository to listen to changes before ‘pus
 
 **Abstract**
 
-CineVivo is a concept-tool for live visual performance where code-text can become a second layer of communication and visual information. CineVivo is a mini-language ongoing development in OpenFrameworks by Esteban Betancur. Th is concept-tool has also been explored and exploded by connecting with other open sources platforms such as Supercollider, Chuck, and Tidal using OSC protocol. Th e following paper presents an overview of the conceptual framework, and the technical speci ﬁ cations embedded in CineVivo, as well as a deep description of MOTHER, an electronic literature live-performance where CineVivo was used.
+CineVivo is a concept tool for live visual performance where code-text can become a second layer of communication and visual information. CineVivo is a mini-language ongoing development in OpenFrameworks by Esteban Betancur. Th is concept-tool has also been explored and exploded by connecting with other open sources platforms such as Supercollider, Chuck, and Tidal using OSC protocol. The following paper presents an overview of the conceptual framework, and the technical speci ﬁ cations embedded in CineVivo, as well as a deep description of MOTHER, an electronic literature live-performance where CineVivo was used.
+
+
+***
+
+## What Am I Looking At?: An Approach to Describing the Projected Image in Live Coding Performance (https://www.semanticscholar.org/paper/What-Am-I-Looking-At-%3A-An-Approach-to-Describing-in-Lawson/bbe3c07f480a309ed771c72a1554c8a341140e37)
+
+**Abstract**
+
+The authors investigate and deconstruct a live coding performance’s projected image to develop an approach for describing
+what is within that projected frame. They use Roland Barthes, Michel Foucault, and Vilém Flusser as models for
+constructing a descriptive framework using text, graphics, annotation, interface, and images.
+
