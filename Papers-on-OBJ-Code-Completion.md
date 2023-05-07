@@ -96,9 +96,26 @@ implementation of the algorithm, asks some philosophical questions and speculate
 ***
 
 
-## Hydra : live coding networked visuals
+## Hydra: live coding networked visuals
 
 **Abstract**
 
-Hydra is a browser-based platform for live coding visuals, in which each window of the browser can be used as a node of a modular and distributed video synthesizer
+Hydra is a browser-based platform for live coding visuals, in which each window of the browser can be used as a node of a modular and distributed video synthesizer.
 
+
+***
+
+## Live coding the code: an environment for ‘meta’ live code performance (https://r.search.yahoo.com/_ylt=Awr48M7XxVdk274t0.BXNyoA;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1683502679/RO=10/RU=https%3a%2f%2fzenodo.org%2frecord%2f3939279%2ffiles%2fposter129-iclc2020-meta.pdf/RK=2/RS=cf0yKdJx3D8oFck2fLCdqngTyJA-)
+
+**Abstract**
+
+Live coding languages operate by constructing and reconstructing
+a program designed to create sound. These languages often have
+domain-specific affordances for sequencing changes over time, commonly described as patterns or sequences. Rarely are these affordances completely generic. Instead, live coders work within the constraints of their chosen language, sequencing parameters the language
+allows with the timing that the language allows.
+This paper presents a novel live coding environment for the existing language Lissajous that allows sequences of text input to be
+recorded, replayed, and manipulated just like any other musical parameter. Although initially written for the Lissajous language, the
+presented environment is able to interface with other browser-based
+live coding languages such as Gibber. This paper outlines our motivations behind the development of the presented environment before
+discussing its creative affordances and technical implementation, concluding with a discussion on a number of evaluation metrics for such
+an environment and how the work can be extended in the future
