@@ -118,4 +118,21 @@ recorded, replayed, and manipulated just like any other musical parameter. Altho
 presented environment is able to interface with other browser-based
 live coding languages such as Gibber. This paper outlines our motivations behind the development of the presented environment before
 discussing its creative affordances and technical implementation, concluding with a discussion on a number of evaluation metrics for such
-an environment and how the work can be extended in the future
+an environment and how the work can be extended in the future.
+
+## Layers of Unpredictability: Developing the Aesthetic and Identity of a Network-Based Live Coding Ensemble
+
+**Abstract**
+
+Live coding often involves a feedback loop between machine and human performers who understand the
+code both through the knowledge of the coding language and the embodied understanding of the output,
+i.e. the action of listening. The unpredictability of live coding is entangled with and heightened by the
+considerations behind a remote collective practice and the use of a collaborative interface designed to
+provide three main channels of communication to the collaborators: written characters, sound, and
+visuals.
+The ability to navigate multiple layers of unpredictability, combined with a constant awareness of each
+performer’s individual aesthetic and the accumulation of individual and group experiences are the
+foundations for an ensemble to develop a group identity. In this paper, we’ll discuss each of these
+foundational blocks through the lens of the authors’ experiences in building such a collective aesthetic
+within the Supercontinent ensemble.
+
