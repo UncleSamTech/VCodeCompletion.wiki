@@ -59,7 +59,7 @@ what is within that projected frame. They use Roland Barthes, Michel Foucault, a
 constructing a descriptive framework using text, graphics, annotation, interface, and images.
 
 
-## Sardine: A Modular Python Live Coding Environment
+## Sardine: A Modular Python Live Coding Environment (https://iclc.toplap.org/2023/catalogue/paper/sardine-a-modular-python-live-coding-environment.html)
 
 **Abstract**
 
