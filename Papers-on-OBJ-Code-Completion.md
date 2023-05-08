@@ -120,7 +120,7 @@ live coding languages such as Gibber. This paper outlines our motivations behind
 discussing its creative affordances and technical implementation, concluding with a discussion on a number of evaluation metrics for such
 an environment and how the work can be extended in the future.
 
-## Layers of Unpredictability: Developing the Aesthetic and Identity of a Network-Based Live Coding Ensemble
+## Layers of Unpredictability: Developing the Aesthetic and Identity of a Network-Based Live Coding Ensemble (https://r.search.yahoo.com/_ylt=Awr.0fWRa1hk2IszWDtXNyoA;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1683545105/RO=10/RU=https%3a%2f%2fzenodo.org%2frecord%2f6205097%2ffiles%2f03_Layers%2520of%2520Unpredictability_%2520Developing%2520the%2520Aesthetic%2520and%2520Identity%2520of%2520a%2520Network-Based%2520Live%2520Coding%2520Ensemble.pdf/RK=2/RS=FFcDeXCapn4XuIQEkeHAgs7hhek-)
 
 **Abstract**
 
