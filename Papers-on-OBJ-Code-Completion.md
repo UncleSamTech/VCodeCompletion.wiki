@@ -142,3 +142,6 @@ within the Supercontinent ensemble.
 **Abstract**
 
  This paper will describe the concept to completion process of live coding Pix2Pix and StyleGan2 neural nets for the generation of new visuals.  The following pages will describe real-time live coding neural net input data and live coding neural net tensor weights.
+
+
+
