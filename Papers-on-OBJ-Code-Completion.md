@@ -144,13 +144,13 @@ within the Supercontinent ensemble.
  This paper will describe the concept to completion process of live coding Pix2Pix and StyleGan2 neural nets for the generation of new visuals.  The following pages will describe real-time live coding neural net input data and live coding neural net tensor weights.
 
 
-## Strudel: Live Coding Patterns on the Web
+## Strudel: Live Coding Patterns on the Web 
 
 **Abstract**
 
 This paper introduces Strudel, which faithfully ports the TidalCycles approach to live coding algorithmic patterns to native JavaScript and the web. We begin by giving a little background of the first year of development, before sharing some detail about its implementation and examples of use. We go on to outline the wide range of synthesis and other outputs available in Strudel, including WebAudio, MIDI, OSC (for SuperDirt), WebSerial and CSound, and introduce Strudel's REPL live editor, including its built-in visualizations. We then compare Strudel with Tidal, the trade-offs involved between JavaScript and Haskell, and the unique capabilities offered by Strudel for aligning patterns, before concluding with some thoughts about the future.
 
-## Genny: Designing and Exploring a Live Coding Interface for Generative Models
+## Genny: Designing and Exploring a Live Coding Interface for Generative Models (https://iclc.toplap.org/2023/catalogue/paper/genny-designing-and-exploring-a-live-coding-interface-for-generative-models.html)
 
 **Abstract**
 
