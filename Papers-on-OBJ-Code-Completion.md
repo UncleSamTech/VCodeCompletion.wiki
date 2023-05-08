@@ -144,7 +144,7 @@ within the Supercontinent ensemble.
  This paper will describe the concept to completion process of live coding Pix2Pix and StyleGan2 neural nets for the generation of new visuals.  The following pages will describe real-time live coding neural net input data and live coding neural net tensor weights.
 
 
-## Strudel: Live Coding Patterns on the Web 
+## Strudel: Live Coding Patterns on the Web (https://iclc.toplap.org/2023/catalogue/paper/strudel-live-coding-patterns-on-the-web.html)
 
 **Abstract**
 
