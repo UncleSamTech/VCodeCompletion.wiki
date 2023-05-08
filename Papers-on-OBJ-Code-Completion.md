@@ -162,3 +162,9 @@ We present Genny, a live coding interface for interacting with generative models
 **Abstract**
 
 Live coding environments that use text input and audio output have the potential to be accessible and expressive for Blind and Visually Impaired (BVI) people. However, little is known about their compatibility with the assistive technologies BVI people use, including screen readers and braille displays, or the experiences of BVI live coders. To address this gap, we formed FiLOrk, a live coding ensemble made up of five BVI high school students at the Filomen M. D'Agostino Greenberg Music School (aka the Fil'). We introduce the goals and open questions guiding FiLOrk and report initial findings from our experiences designing a learning environment and building a custom, collaborative text editor, text management.
+
+## Asymmetric Performance in Virtual Reality and Code
+
+**Abstract**
+
+Virtual reality enables a rich 3D user experience where immediate feedback can yield lively interactions. For live coding, however, the rigid, text-based nature of source code is still a serious impediment to achieving such an experience, as text input in virtual reality is significantly slower than on a physical keyboard. We present an asymmetric live-coding environment, in which a performance can benefit from both the fluid and flexible direct manipulation capabilities of virtual reality and the expressive power of text-based code. Here, one performer interacts with parameters and code blocks of the system using their hands in virtual reality but is ultimately constrained by the code defined by another performer immersed in a dedicated programming and runtime environment with full access to the source of the system. We present a proof-of-concept implementation of such a system and describe future directions for its development.
