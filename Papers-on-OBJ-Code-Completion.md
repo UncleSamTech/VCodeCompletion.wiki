@@ -155,3 +155,10 @@ This paper introduces Strudel, which faithfully ports the TidalCycles approach t
 **Abstract**
 
 We present Genny, a live coding interface for interacting with generative models. By implementing a streamlined generative model API within a Web-based live coding environment, we explore possibilities for how generative models can support live coding. We describe the implementation of our interface components and the backend system for working with generative models, show several design patterns with template code, and describe the use of a practical generation method for live coding performance. The system currently enables the generation of two-bar rhythm patterns using lightweight models that support near-instantaneous inference, which are able to suggest and display alternative rhythm patterns based on live coders' own inputs. Finally, we discuss reflections on this implementation approach, its current limitations, and further possibilities.
+
+
+## Addressing Accessibility for Blind and Visually Impaired Live Coders
+
+**Abstract**
+
+Live coding environments that use text input and audio output have the potential to be accessible and expressive for Blind and Visually Impaired (BVI) people. However, little is known about their compatibility with the assistive technologies BVI people use, including screen readers and braille displays, or the experiences of BVI live coders. To address this gap, we formed FiLOrk, a live coding ensemble made up of five BVI high school students at the Filomen M. D'Agostino Greenberg Music School (aka the Fil'). We introduce the goals and open questions guiding FiLOrk and report initial findings from our experiences designing a learning environment and building a custom, collaborative text editor, text management.
