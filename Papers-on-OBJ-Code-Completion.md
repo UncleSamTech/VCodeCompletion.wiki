@@ -136,3 +136,9 @@ foundations for an ensemble to develop a group identity. In this paper, we’ll 
 foundational blocks through the lens of the authors’ experiences in building such a collective aesthetic
 within the Supercontinent ensemble.
 
+
+## Live Coding Deep Neural Nets (https://zenodo.org/record/5888394#.ZFh5knbMJhE)
+
+**Abstract**
+
+ This paper will describe the concept to completion process of live coding Pix2Pix and StyleGan2 neural nets for the generation of new visuals.  The following pages will describe real-time live coding neural net input data and live coding neural net tensor weights.
