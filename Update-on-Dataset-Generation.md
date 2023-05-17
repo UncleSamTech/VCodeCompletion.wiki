@@ -1,8 +1,11 @@
 ## Extract only the blob id and saved it to a new file
 
-`cut -d';' -f1 | sort | uniq >> b2fsb`
+`cut -d';' -f1 | sort | uniq >> b2fsb` sb3 => (29786), sb2 => (33095)
 
 ## Access the contents of the blob and save them with their blobid to a new file
+
+sb3_blobs contents (5280), sb2_blobs (21285) 
+after unique blobs => sb2 (50) sb3 (111)
 
 `#!/bin/bash`
 `INPUT="uniqsb3blobid.csv"`
@@ -20,6 +23,7 @@
 ## Deleted all empty files in the blob contents directory that are empty
 
 `find ./ -maxdepth 1 -type f -size 0 -delete`
+sb3 => 56, sb2 => 18
 
 ## Extracted Blobids from the saved filenames
 
@@ -36,6 +40,8 @@ do
 done
 `
 ## Used the sed command to replace the underscore with with forward slash
+
+sb2 project count => (18) , sb3 => 56
 
 `#!/bin/bash
 file="b2psb3actual2.csv"
@@ -63,3 +69,4 @@ while read p; do
     cd /data/play/UncleSamTech/vscoderesearch
 done < $INPUT`
 
+sb3 projects (10), sb2 projects (6)
