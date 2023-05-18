@@ -23,10 +23,6 @@ sb3_blobs contents (21702), sb2_blobs (21285)
 
 sb2 empty blobs => 21235, sb3 empty blobs => 21591
 
-## Extracted Blobids from the saved filenames
-
-`grep -irl "\n " | cut -d "." -f 1 >> sb2actualblobs.csv`
-
 ## Used the extracted blobids to get the project names
 
 `#!/bin/bash
@@ -37,9 +33,8 @@ do
  echo "$line"|~/lookup/getValues b2P|cut -d ";" -f 2- | uniq|sort|uniq  >> b2psb3actual2.csv
 done
 `
+**Results** => sb2projectnames => 21235 , sb3projectnames => 21694
 ## Used the sed command to replace the underscore with with forward slash
-
-sb2 project count => (18) , sb3 => 56
 
 `#!/bin/bash
 file="b2psb3actual2.csv"
@@ -48,6 +43,20 @@ for line in $lines
 do
  echo "$line" | sed -e $'s/_/\//g' >> b2psb3underremoved.csv
 done`
+
+**Results** => sb2projectnames => 21234 , sb3projectnames => 21693
+
+## Used the sed command to remove semicolon and move project names to new lines
+
+`#!/bin/bash
+file="b2psb3actual2.csv"
+lines=$(cat $file)
+for line in $lines
+do
+ echo "$line" | sed -e $'s/;/\n/g' >> b2psb3underremoved.csv
+done`
+
+**Results** => sb2projectnames (4950890) , sb3projectnames ()
 
 ## Downloaded the projects from Github
  
