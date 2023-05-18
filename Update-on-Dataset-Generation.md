@@ -21,7 +21,7 @@ sb3_blobs contents (21702), sb2_blobs (21285)
 ## Check for empty blobs
 `find -type f -empty | wc -l`
 
-sb2 empty blobs => 21235, sb3 empty blobs => 
+sb2 empty blobs => 21235, sb3 empty blobs => 21591
 
 ## Extracted Blobids from the saved filenames
 
