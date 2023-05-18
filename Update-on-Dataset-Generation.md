@@ -76,4 +76,3 @@ while read p; do
     cd /data/play/UncleSamTech/vscoderesearch
 done < $INPUT`
 
-sb3 projects (10), sb2 projects (6)
