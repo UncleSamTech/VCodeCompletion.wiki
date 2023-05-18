@@ -56,7 +56,7 @@ do
  echo "$line" | sed -e $'s/;/\\n/g' >> b2psb3projectnamesnewlineadded.csv
 done`
 
-**Results** => sb2projectnames (4950890) , sb3projectnames ()
+**Results** => sb2projectnames (4950890) , sb3projectnames (6338593)
 
 ## Downloaded the projects from Github
  
