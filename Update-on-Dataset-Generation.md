@@ -49,11 +49,11 @@ done`
 ## Used the sed command to remove semicolon and move project names to new lines
 
 `#!/bin/bash
-file="b2psb3actual2.csv"
+file="b2psb3projectnamesunderremoved.csv"
 lines=$(cat $file)
 for line in $lines
 do
- echo "$line" | sed -e $'s/;/\n/g' >> b2psb3underremoved.csv
+ echo "$line" | sed -e $'s/;/\\n/g' >> b2psb3projectnamesnewlineadded.csv
 done`
 
 **Results** => sb2projectnames (4950890) , sb3projectnames ()
