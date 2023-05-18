@@ -1,11 +1,11 @@
 ## Extract only the blob id and saved it to a new file
 
-`cut -d';' -f1 | sort | uniq >> b2fsb` sb3 => (29786), sb2 => (33095)
+`cut b2fsb3.csv -d";" -f1 | sort | uniq > blobsb3uniq.csv` sb3 => (21702), sb2 => (21285)
 
 ## Access the contents of the blob and save them with their blobid to a new file
 
-sb3_blobs contents (5280), sb2_blobs (21285) 
-after unique blobs => sb2 (50) sb3 (111)
+sb3_blobs contents (21702), sb2_blobs (21285) 
+
 
 `#!/bin/bash`
 `INPUT="uniqsb3blobid.csv"`
@@ -18,12 +18,10 @@ after unique blobs => sb2 (50) sb3 (111)
     `cd ../`
 `done < $INPUT`
 `IFS=$OLDIFS`
+## Check for empty blobs
+`find -type f -empty | wc -l`
 
-
-## Deleted all empty files in the blob contents directory that are empty
-
-`find ./ -maxdepth 1 -type f -size 0 -delete`
-sb3 => 56, sb2 => 18
+sb2 empty blobs => 21235, sb3 empty blobs => 
 
 ## Extracted Blobids from the saved filenames
 
