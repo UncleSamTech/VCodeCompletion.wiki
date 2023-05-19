@@ -10,3 +10,4 @@ sb2 blobs => 35360, sb3 blobs =>  30725
 
 `cat sb3-blobs.txt |cut -d \; -f 1 | ~/lookup/getValues b2P | tee sb3-projects.txt`
 
+sb3projects => 30717, sb2projects => 35250
