@@ -6,3 +6,7 @@
 
 sb2 blobs => 35360, sb3 blobs =>  30725
 
+## Get projects from the blobs
+
+`cat sb3-blobs.txt |cut -d \; -f 1 | ~/lookup/getValues b2P | tee sb3-projects.txt`
+
