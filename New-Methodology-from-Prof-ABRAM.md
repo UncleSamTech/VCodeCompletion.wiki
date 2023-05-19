@@ -15,3 +15,5 @@ sb3projects => 30717, sb2projects => 35250
 ## Extract the Project names
 
 `cat sb2-projects.txt | cut  -d";" -f2- >> sb2-only-projects.txt`
+
+**Results** sb2projects => 35250, sb3projects => 30717
