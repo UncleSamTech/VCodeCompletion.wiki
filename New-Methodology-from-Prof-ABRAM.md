@@ -17,3 +17,35 @@ sb3projects => 30717, sb2projects => 35250
 `cat sb2-projects.txt | cut  -d";" -f2- >> sb2-only-projects.txt`
 
 **Results** sb2projects => 35250, sb3projects => 30717
+
+## Sort for uniq project names
+
+`cat sb3-only-projects.txt | cut -d\; -f 3 sb2-projects.txt   | sort -u  >>  `
+
+## Replace underscore with forward slash
+
+`#!/bin/bash file="b2psb3actual2.csv" lines=$(cat $file) for line in $lines do echo "$line" | sed -e $'s/_/\//g' >> b2psb3underremoved.csv done`
+
+**Results**
+
+sb2 (3400) , sb3(6440)
+
+## Downloaded projects using the script below
+
+`#!/bin/bash
+INPUT="sb3projnameswithforward.csv"
+while read p; do
+    folder=`echo $p | cut -d\/ -f2`
+    mkdir $folder
+    git clone --bare https://:@github.com/$p /data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/sb3projects/$folder
+    cd /data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/sb3projects/$folder
+    mkdir /data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/sb3projects/$folder/.git
+    mv /data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/sb3projects/$folder/*  /data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/sb3projects/$folder/.git
+    git config --bool core.bare false
+    git reset --hard
+    git branch
+    cd /data/play/UncleSamTech/vscoderesearch/filesvscode
+done < $INPUT`
+
+**Results**
+sb3 projects (3272), sb3 projects ()
