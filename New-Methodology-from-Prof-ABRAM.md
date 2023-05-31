@@ -57,3 +57,5 @@ sb3 projects (3272), sb3 projects (2053)
 ## Check the size of a directory in Linux
 
 `du -sh sb3projects` (187GIG)
+
+`du -sh sb2projects` (465GIG)
