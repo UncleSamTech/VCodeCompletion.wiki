@@ -53,3 +53,7 @@ sb3 projects (3272), sb3 projects (2053)
 ## Copy over code to Cloud Storage
 
 `gsutil -m cp -nr /data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/sb2projects/ gs://scratch_buckets_emplab`
+
+## Check the size of a directory in Linux
+
+`du -sh sb3projects`
