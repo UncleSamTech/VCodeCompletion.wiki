@@ -59,3 +59,21 @@ sb3 projects (3272), sb3 projects (2053)
 `du -sh sb3projects` (187GIG)
 
 `du -sh sb2projects` (465GIG)
+
+## Get the file Revisions
+`#!/bin/bash
+INPUT=/data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/sb3projectname.txt
+while read p; do
+    folder=`echo $p | cut -d\/ -f2`
+    mkdir /data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/revisions/sb3projrevisions/$folder
+    cd /data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/sb3projects/$folder
+    branch=`git rev-parse --abbrev-ref HEAD`
+    git checkout $branch
+    git ls-tree -r --name-only $branch | grep -i '\.sb3$' > /data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/revisions/sb3projrevisions/$folder/sb3files.txt
+    INPUT2=/data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/revisions/sb3projrevisions/$folder/sb3files.txt
+    while read k; do
+        filename=`echo $k | sed 's/\.[^.]*$//'| sed 's/\//\_FOLDER_/g'`
+        git log --follow -- "${k}" > "/data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/revisions/sb3projrevisions/${folder}/${filename}.txt"
+    done < $INPUT2
+    rm /data/play/UncleSamTech/vscoderesearch/filesvscode/abrams_code/revisions/sb3projrevisions/$folder/sb3files.txt
+done < $INPUT`
